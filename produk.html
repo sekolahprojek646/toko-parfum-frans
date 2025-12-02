@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velixir - Produk</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f3e5f5;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 50px;
+            background: linear-gradient(90deg,#4a148c,#6a1b9a);
+            color: white;
+        }
+        nav .logo { font-size: 28px; font-weight: bold; }
+        nav a {
+            color: white;
+            margin-left: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover { text-decoration: underline; }
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://via.placeholder.com/1200x400.png?text=Produk+Velixir') center/cover no-repeat;
+            color: white;
+        }
+        .hero h1 { font-size: 50px; margin-bottom: 20px; }
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 50px 20px;
+        }
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            width: 250px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .product-card:hover { transform: scale(1.05); }
+        .product-card img { width: 100%; border-radius: 15px; margin-bottom: 15px; }
+        .product-card h3 { margin-bottom: 10px; }
+        .product-card .price { 
+            font-size: 18px; 
+            font-weight: bold; 
+            color: #4a148c; 
+            margin-top: 10px;
+        }
+        footer {
+            background: #4a148c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+        @media(max-width:768px) { .products { flex-direction: column; align-items: center; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">Velixir</div>
+        <div class="menu">
+            <a href="index.html">Beranda</a>
+            <a href="produk.html">Produk</a>
+            <a href="tentang.html">Tentang</a>
+            <a href="kontak.html">Kontak</a>
+        </div>
+    </nav>
+    <div class="hero">
+        <h1>Produk Velixir</h1>
+        <p>Lihat varian parfum eksklusif kami</p>
+    </div>
+    <section class="products">
+        <div class="product-card">
+            <img src="../../XI Pascal/Toko Online Garciaja/valixir orion" alt="Orion">
+            <h3>Orion</h3>
+            <p>Aroma segar dan elegan, cocok untuk siang hari.</p>
+            <p class="price">Rp 450.000</p>
+        </div>
+        <div class="product-card">
+            <img src="../../XI Pascal/Toko Online Garciaja/galatea" alt="Galatea">
+            <h3>Galatea</h3>
+            <p>Aroma lembut dan romantis, menenangkan hati.</p>
+            <p class="price">Rp 480.000</p>
+        </div>
+        <div class="product-card">
+            <img src="../../XI Pascal/Toko Online Garciaja/apolo" alt="Apollo">
+            <h3>Apollo</h3>
+            <p>Aroma kuat dan maskulin, menonjolkan karakter Anda.</p>
+            <p class="price">Rp 500.000</p>
+        </div>
+        <div class="product-card">
+            <img src="../../XI Pascal/Toko Online Garciaja/narci" alt="Narcissus">
+            <h3>Narcissus</h3>
+            <p>Aroma mewah dan memikat, untuk momen spesial.</p>
+            <p class="price">Rp 520.000</p>
+        </div>
+        <div class="product-card">
+            <img src="../../XI Pascal/Toko Online Garciaja/icrus" alt="Icarus">
+            <h3>Icarus</h3>
+            <p>Aroma unik dan berani, menonjolkan sisi kreatif Anda.</p>
+            <p class="price">Rp 470.000</p>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 Velixir Perfume Shop. Semua Hak Dilindungi.</p>
+    </footer>
+</body>
+</html>

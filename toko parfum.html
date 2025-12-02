@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velixir Perfume Shop</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background-color: #4a148c;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background-color: #6a1b9a;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .product-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            width: 220px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .product-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .product-card h3 {
+            margin: 10px 0 5px;
+        }
+
+        .product-card p {
+            margin: 5px 0;
+        }
+
+        .product-card button {
+            background-color: #4a148c;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .product-card button:hover {
+            background-color: #6a1b9a;
+        }
+
+        footer {
+            background-color: #4a148c;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px){
+            .products {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Velixir Perfume Shop</h1>
+        <p>Eksplorasi Aroma Mewah untuk Setiap Momen</p>
+    </header>
+
+    <nav>
+        <a href="#products">Produk</a>
+        <a href="#about">Tentang</a>
+        <a href="#contact">Kontak</a>
+    </nav>
+
+    <div class="container">
+        <section id="products">
+            <h2 style="text-align:center; margin-bottom:20px;">Varian Parfum Velixir</h2>
+            <div class="products">
+                <!-- Orion -->
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/200x200.png?text=Orion" alt="Orion Perfume">
+                    <h3>Orion</h3>
+                    <p>Rp 450.000</p>
+                    <button onclick="addToCart('Orion')">Tambah ke Keranjang</button>
+                </div>
+                <!-- Galatea -->
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/200x200.png?text=Galatea" alt="Galatea Perfume">
+                    <h3>Galatea</h3>
+                    <p>Rp 450.000</p>
+                    <button onclick="addToCart('Galatea')">Tambah ke Keranjang</button>
+                </div>
+                <!-- Apollo -->
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/200x200.png?text=Apollo" alt="Apollo Perfume">
+                    <h3>Apollo</h3>
+                    <p>Rp 450.000</p>
+                    <button onclick="addToCart('Apollo')">Tambah ke Keranjang</button>
+                </div>
+                <!-- Narcissus -->
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/200x200.png?text=Narcissus" alt="Narcissus Perfume">
+                    <h3>Narcissus</h3>
+                    <p>Rp 450.000</p>
+                    <button onclick="addToCart('Narcissus')">Tambah ke Keranjang</button>
+                </div>
+                <!-- Icarus -->
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/200x200.png?text=Icarus" alt="Icarus Perfume">
+                    <h3>Icarus</h3>
+                    <p>Rp 450.000</p>
+                    <button onclick="addToCart('Icarus')">Tambah ke Keranjang</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" style="margin-top:50px; text-align:center;">
+            <h2>Tentang Velixir</h2>
+            <p>Velixir menghadirkan parfum mewah dengan aroma yang memikat, cocok untuk setiap suasana dan karakter unik Anda.</p>
+        </section>
+
+        <section id="contact" style="margin-top:50px; text-align:center;">
+            <h2>Kontak Kami</h2>
+            <p>Email: info@velixir.com | Telepon: 0812-3456-7890</p>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2025 Velixir Perfume Shop. Semua Hak Dilindungi.
+    </footer>
+
+    <script>
+        function addToCart(product) {
+            alert(product + " telah ditambahkan ke keranjang!");
+        }
+    </script>
+</body>
+</html>
